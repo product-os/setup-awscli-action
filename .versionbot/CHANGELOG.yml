@@ -1,4 +1,17 @@
 - commits:
+    - subject: Update crazy-max/ghaction-import-gpg action to v7.1.0
+      hash: 12d7602a1f1003fc002e7bdc286c0567ed831cea
+      body: |
+        Update crazy-max/ghaction-import-gpg from 7.0.0 to 7.1.0
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: balena-renovate[bot]
+      nested: []
+  version: 0.0.39
+  title: ""
+  date: 2026-12-07T01:00:41.128Z
+- commits:
     - subject: Update actions/cache action to v6
       hash: 33f88c792f04494edb79edea02281fb152b243a7
       body: |
